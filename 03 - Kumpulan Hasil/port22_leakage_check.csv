@@ -1,0 +1,2 @@
+split,benign_total,benign_port22_count,benign_port22_pct,attack_total,attack_port22_count,attack_port22_pct
+"TRAIN (data training asli, unscaled)",677609,0,0.0,47467,17385,36.6254

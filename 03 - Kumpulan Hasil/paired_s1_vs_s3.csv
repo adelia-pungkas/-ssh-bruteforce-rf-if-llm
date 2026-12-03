@@ -1,0 +1,9 @@
+varian,kondisi,n_seed,selisih_F1_rata2,CI95_bawah,CI95_atas,p_paired_t,seed_S3_lebih_baik
+S3,full,5,-0.0001,-0.0002,0.0,0.0778,1/5
+S3,no_dst,5,-0.0068,-0.0138,0.0002,0.0532,1/5
+S3,no_dst_stream,5,0.0311,0.0274,0.0347,0.0,5/5
+S3,no_src_dst_stream,5,0.1411,0.105,0.1772,0.0004,5/5
+S3_portfix,full,5,-0.0002,-0.0003,-0.0001,0.0019,0/5
+S3_portfix,no_dst,5,-0.0071,-0.0126,-0.0015,0.0249,0/5
+S3_portfix,no_dst_stream,5,-0.053,-0.0703,-0.0358,0.001,0/5
+S3_portfix,no_src_dst_stream,5,0.1348,0.1159,0.1537,0.0,5/5

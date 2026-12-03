@@ -1,0 +1,4 @@
+dataset,total_baris,baris_ada_ketidakkonsistenan,persen_baris_ada_ketidakkonsistenan,persen_destination_port22,persen_source_port22
+serangan_asli_train,47467,0,0.0,36.6254,52.5017
+sintetis_final,23759,2387,10.0467,44.2948,53.7523
+sintetis_portfix,23759,2042,8.5946,36.2978,53.0536

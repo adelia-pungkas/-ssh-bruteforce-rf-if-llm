@@ -1,0 +1,5 @@
+algoritma,keterangan,scenario,recall,f1_score,mcc,pr_auc,accuracy,precision,balanced_accuracy,roc_auc,fpr,fnr
+Random Forest,S1 - data asli,S1_RandomForest_asli,0.9991,0.9993,0.9993,1.0,0.9999,0.9995,0.9995,1.0,0.0,0.0009
+Random Forest,S3 - data asli + sintetis LLM,S3_RandomForest_augmentasi_LLM,0.9989,0.9994,0.9994,1.0,0.9999,0.9999,0.9995,1.0,0.0,0.0011
+Isolation Forest,"S2 - baseline, threshold dari validation",S2_IsolationForest_baseline,1.0,0.1267,0.0482,0.0506,0.0976,0.0676,0.5172,0.3813,0.9657,0.0
+Isolation Forest,S4 - threshold dikalibrasi data sintetis,S4_IsolationForest_kalibrasi_sintetis,1.0,0.1255,0.0396,0.0506,0.0874,0.0669,0.5117,0.3813,0.9765,0.0
