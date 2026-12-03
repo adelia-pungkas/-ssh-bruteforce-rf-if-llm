@@ -1,0 +1,18 @@
+{
+  "TCP SYN Flag": {
+    "Not set": 0,
+    "Set": 1
+  },
+  "TCP ACK Flag": {
+    "Not set": 0,
+    "Set": 1
+  },
+  "TCP FIN Flag": {
+    "Not set": 0,
+    "Set": 1
+  },
+  "TCP RST Flag": {
+    "Not set": 0,
+    "Set": 1
+  }
+}

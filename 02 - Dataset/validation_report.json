@@ -1,0 +1,178 @@
+{
+  "1_kesesuaian_skema": true,
+  "2_tipe_data": true,
+  "3_rentang_nilai_violations": [
+    [
+      "IP Length",
+      "18"
+    ],
+    [
+      "IP TTL",
+      "265"
+    ],
+    [
+      "IP Flags",
+      "8"
+    ],
+    [
+      "IP Fragment Offset",
+      "12"
+    ],
+    [
+      "IP Version",
+      "31"
+    ],
+    [
+      "IP DSCP Field",
+      "8"
+    ],
+    [
+      "IP Checksum",
+      "4226"
+    ],
+    [
+      "TCP Source Port",
+      "1851"
+    ],
+    [
+      "TCP Destination Port",
+      "1632"
+    ],
+    [
+      "TCP Length",
+      "8"
+    ],
+    [
+      "TCP Sequence Number",
+      "78"
+    ],
+    [
+      "TCP Acknowledgment Number",
+      "82"
+    ],
+    [
+      "TCP Flags",
+      "254"
+    ],
+    [
+      "TCP SYN Flag",
+      "8"
+    ],
+    [
+      "TCP ACK Flag",
+      "8"
+    ],
+    [
+      "TCP FIN Flag",
+      "8"
+    ],
+    [
+      "TCP RST Flag",
+      "8"
+    ],
+    [
+      "TCP Window Size",
+      "1216"
+    ],
+    [
+      "TCP Checksum",
+      "2880"
+    ],
+    [
+      "TCP Stream",
+      "3872"
+    ]
+  ],
+  "4_distribusi_violations": [
+    [
+      "IP Length",
+      25666.15
+    ],
+    [
+      "IP TTL",
+      263778.1
+    ],
+    [
+      "IP Flags",
+      47216.23
+    ],
+    [
+      "IP DSCP Field",
+      3737540.29
+    ],
+    [
+      "IP Checksum",
+      40.28
+    ],
+    [
+      "TCP Source Port",
+      36.28
+    ],
+    [
+      "TCP Destination Port",
+      36.62
+    ],
+    [
+      "TCP Length",
+      11413.32
+    ],
+    [
+      "TCP Sequence Number",
+      439818.46
+    ],
+    [
+      "TCP Acknowledgment Number",
+      622031.52
+    ],
+    [
+      "TCP Flags",
+      146156.37
+    ],
+    [
+      "TCP SYN Flag",
+      1804882.88
+    ],
+    [
+      "TCP ACK Flag",
+      2157154.19
+    ],
+    [
+      "TCP FIN Flag",
+      2081080.27
+    ],
+    [
+      "TCP RST Flag",
+      4220594.32
+    ],
+    [
+      "TCP Window Size",
+      26.58
+    ],
+    [
+      "TCP Checksum",
+      40.12
+    ],
+    [
+      "TCP Stream",
+      380.91
+    ]
+  ],
+  "5_korelasi_diff_rata2": 0.4851,
+  "6_duplikasi": 1518,
+  "7_label": true,
+  "8_separabilitas_acc": 0.8406,
+  "9_duplikasi_antar_sintetis": 569,
+  "4b_distribusi_violations_FINAL": [],
+  "5b_korelasi_diff_rata2_FINAL": 0.0726,
+  "8b_separabilitas_acc_FINAL": 0.8634,
+  "8c_top_kolom_pembeda": {
+    "IP Source": 0.431,
+    "TCP Sequence Number": 0.3731,
+    "TCP Acknowledgment Number": 0.0878,
+    "IP Length": 0.0443,
+    "TCP Window Size": 0.0392,
+    "TCP Destination Port": 0.014,
+    "TCP Length": 0.0072,
+    "IP DSCP Field": 0.0018
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "real_dst22": 0.3663,
+  "real_src22": 0.525,
+  "real_both22": 0.0,
+  "real_neither22": 0.1087,
+  "synth_before_dst22": 0.4429,
+  "synth_after_dst22": 0.363,
+  "rows_before": 23759,
+  "rows_after": 23759,
+  "dropped_dup_vs_real": 0,
+  "dropped_dup_internal": 0,
+  "seed": 42
+}
